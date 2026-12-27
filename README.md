@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/fractal.svg" width="100%" alt="Living fractal: an animated ember bloom with twelve branching arms">
+  <img src="assets/fractal.svg" width="100%" alt="Living fractal: a warm ember bloom of twelve branching arms that keeps changing shape">
 </p>
 
 ## Game of Life
