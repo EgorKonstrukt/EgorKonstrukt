@@ -158,13 +158,13 @@ def build_svg(seed: int):
     w("</g>")
 
     # header
-    w(f'<rect x="{X0}" y="27" width="8" height="8" rx="2" fill="{ACCENT}"/>')
+    w(f'<rect x="{X0}" y="26" width="9" height="9" rx="2" fill="{ACCENT}"/>')
     w(
-        f'<text x="{X0 + 18}" y="35.5" class="mono" font-size="12.5" font-weight="600" '
+        f'<text x="{X0 + 20}" y="36" class="mono" font-size="14.5" font-weight="600" '
         f'letter-spacing="2.2" fill="{INK}">CONWAY&#39;S GAME OF LIFE</text>'
     )
     w(
-        f'<text x="{X0 + 258}" y="35.5" class="mono" font-size="11.5" '
+        f'<text x="{X0 + 262}" y="36" class="mono" font-size="13" '
         f'letter-spacing="1.6" fill="{DIM}">B3/S23</text>'
     )
 
@@ -172,12 +172,12 @@ def build_svg(seed: int):
     lx = WIDTH - X0
     for _, color, label in reversed(BUCKETS):
         w(
-            f'<text x="{lx}" y="35.5" text-anchor="end" class="sans" font-size="12" '
-            f'fill="#74808f">{label}</text>'
+            f'<text x="{lx}" y="36" text-anchor="end" class="sans" font-size="13.5" '
+            f'fill="#78859a">{label}</text>'
         )
-        tw = len(label) * 6.3
-        w(f'<rect x="{lx - tw - 14:.1f}" y="28" width="8" height="8" rx="1.5" fill="{color}"/>')
-        lx -= tw + 14 + 22
+        tw = len(label) * 7.1
+        w(f'<rect x="{lx - tw - 15:.1f}" y="28" width="9" height="9" rx="1.5" fill="{color}"/>')
+        lx -= tw + 15 + 24
 
     # generations
     for k, (cells, age) in enumerate(zip(frames, ages)):
