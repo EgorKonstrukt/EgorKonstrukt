@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Zarrakun — Python developer at LayDigital">
+  <img src="assets/fractal.svg" width="100%" alt="Living fractal: an animated ember bloom with twelve branching arms">
 </p>
-
-## About
-
-I'm Egor (Zarrakun), a Python developer at [LayDigital](https://laydigital.ru). I build interactive things mostly from scratch: [ZarinEngine](https://github.com/EgorKonstrukt/ZarinEngine), a 3D ECS game engine written entirely in Python, and [ZarKIFS](https://github.com/EgorKonstrukt/ZarKIFS), a real-time GPU fractal renderer. Next to them live smaller tools: PyQt5 libraries, a Nuitka build manager, a self-hosted Minecraft stack, an Arduino desk display and a couple of MCP servers. When something is missing, I write it.
 
 ## Game of Life
 
